@@ -1,10 +1,11 @@
-# COOL — One Word. Global Attention.
-Version 0.2.0. Independent Solana memecoin landing, not an application or AI service. 
-## Run
-Node 22+; npm start (default port 3000). npm run build checks syntax; npm test runs HTTP, mint and landing checks.
-## Configure
-Edit public/config.json with official contractAddress, buyUrl, twitter and telegram. Keep empty until launch; Buy and Copy are disabled until a valid Solana public key is provided. Verify the mint and official purchase link before launch. Market data comes from DexScreener; missing data is not fabricated.
-## Artwork and motion
-Original independent mascot render and original logo/favicon retained. The mascot is composited with an SVG silhouette mask, animated breathing, subtle body tilt, cursor parallax and suit lights. This is not a new native 4K render or rigged 3D avatar; no facial rig is included. The planet is projected from procedural 3D spherical coordinates; city, satellite, rocket, metallic wordmark and feature artwork are original scalable vector geometry. No mockup screenshots or crops are used. Decorative signal chart is explicitly illustrative, not market data. Reduced-motion support and offscreen canvas suspension included.
-## Render
-Existing free Node web service: npm run build && npm test; npm start; /health endpoint. Automatic deployments from main.
+# COOL — independent Solana memecoin
+Version 0.3.0. Responsive landing, not a trading application. Node 22+, `npm start`, `npm run build`, `npm test`.
+
+## Launch settings
+Edit `public/config.json` to provide the official `contractAddress`, `buyUrl`, `twitter` and `telegram`. A valid Solana address enables copy and purchase. Unavailable market values are never invented. Market quotes are supplied by DexScreener. Existing config is preserved on updates.
+
+## Visuals and motion
+The independent original mascot illustration is masked, not cut from either mockup. Motion uses a WebGL texture deformation shader with independent head, chest, cape, eyelid and light regions; a Canvas 2D fallback offers layered head, breathing, cape and eyelid animation. This is 2.5D animation, not a skinned character mesh or true facial rig. Reduced motion and offscreen suspension are supported. The original logo and favicon remain in assets. New metallic wordmark is SVG; four 512px card assets are procedural ray-marched 3D renders and the space scene is a native 3840x2160 procedural image. Python generators are included in scripts (NumPy and Pillow). The illustrative chart is labeled as such. No mockup pixels are embedded.
+
+## Deployment
+Existing Render free web service, auto-deploy from main. Build `npm run build && npm test`; start `npm start`; `/health` endpoint. The landing is independent and not endorsed by Elon Musk or X.
