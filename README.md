@@ -1,2 +1,10 @@
-# COOL — The Attention Economy OS
-Phase 1 foundation. Run `npm start` with Node 22+, open http://localhost:3000. `npm run build` checks JS syntax; `npm test` checks address validation and HTTP routes. No dependencies required. Original mascot/logo/favicon included in public/assets. All routes share the contract bar. Edit `public/config.json` with `contractAddress`, `buyUrl`, `twitter`, `telegram`. Empty CA disables purchase and copy. If no buy URL is supplied, the configured CA opens Pump.fun. Validate actual mint and official link before public launch. Market data is fetched from DexScreener, cached for 30 seconds. X and AI access are not connected, and those sections are explicit pre-integration screens. Animations are CSS/parallax on a 2D render, not a rigged model. No fake metrics. For Render, Node web service free plan; build `npm run build && npm test`, start `npm start`, health `/health`. No database or paid services are required for this phase. Independent project; not affiliated with Elon Musk or X.
+# COOL — One Word. Global Attention.
+Version 0.2.0. Independent Solana memecoin landing, not an application or AI service. 
+## Run
+Node 22+; npm start (default port 3000). npm run build checks syntax; npm test runs HTTP, mint and landing checks.
+## Configure
+Edit public/config.json with official contractAddress, buyUrl, twitter and telegram. Keep empty until launch; Buy and Copy are disabled until a valid Solana public key is provided. Verify the mint and official purchase link before launch. Market data comes from DexScreener; missing data is not fabricated.
+## Artwork and motion
+Original independent mascot render and original logo/favicon retained. The mascot is composited with an SVG silhouette mask, animated breathing, subtle body tilt, cursor parallax and suit lights. This is not a new native 4K render or rigged 3D avatar; no facial rig is included. The planet is projected from procedural 3D spherical coordinates; city, satellite, rocket, metallic wordmark and feature artwork are original scalable vector geometry. No mockup screenshots or crops are used. Decorative signal chart is explicitly illustrative, not market data. Reduced-motion support and offscreen canvas suspension included.
+## Render
+Existing free Node web service: npm run build && npm test; npm start; /health endpoint. Automatic deployments from main.
