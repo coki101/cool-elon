@@ -1,3 +1,7 @@
+# COOL — single-page memecoin landing
+
+Version 0.4.0: approved homepage only, including animated hero and four cards. No additional sections or mobile tab navigation. The Story and narrative cards link to the original post; the conversation card uses the configured X link when available. Buy buttons and contract copy depend on a valid Solana mint. Footer retains a brief independent-project disclaimer.
+
 # COOL — independent Solana memecoin
 Version 0.3.0. Responsive landing, not a trading application. Node 22+, `npm start`, `npm run build`, `npm test`.
 
